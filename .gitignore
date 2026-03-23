@@ -1,0 +1,5 @@
+.venv/
+.env
+*.xlsx
+*.txt
+.DS_Store
